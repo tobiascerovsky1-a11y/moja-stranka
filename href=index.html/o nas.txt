@@ -1,0 +1,9 @@
+<h1>O nás</h1>
+
+<ul>
+<li><a href="index.html">Domov</a></li>
+<li><a href="onas.html">O nás</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+</ul>
+
+<p>Sme študenti a učíme sa HTML.</p>
